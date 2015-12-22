@@ -1,6 +1,6 @@
 ## Overview
 
-This action mod allows to enforce timeout for the task that spend estimated amount time for execution.
+This action mod allow to enforce timeout for the task that spend estimated amount of time for execution.
 
 ## Mod Installation
 
