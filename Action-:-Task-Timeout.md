@@ -4,7 +4,17 @@ This action mod allow to enforce timeout for the task that spend estimated amoun
 
 ## Mod Installation
 
+###### As Internal Framework Dependency
+
+`compile project(":ametiste-routine-mod-task-timeout")`
+
+###### As Application Dependency
+
 `compile "org.ametiste.routine:ametiste-routine-mod-task-timeout:${routineVersion}"`
+
+###### As Runner Mod
+
+`./mod-install -m ametiste-routine-mod-task-timeout -v _VERSION_ -b /opt/routine-runner/bundles`
 
 ## Mod Configuration
 
