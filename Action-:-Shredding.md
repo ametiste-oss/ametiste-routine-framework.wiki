@@ -26,6 +26,7 @@ Note, all properties must be start with `org.ametiste.routine.mod.shredder` pref
 |------------|-------|---------------|-------------|
 |enabled | Boolean | false | Enables shredding action. |
 |shreddingRate | Long | 60000 | Defines fixed rate of shredding task launches in milliseconds. |
+|staleStates | String | DONE | Defines list of stale states, on which tasks should be removed. Note, may have value of `DONE` or `TERMINATED`, or bot `DONE,TERMINATED`. |
 |staleThreshold.value | Integer | 12 | Defines threshold time value to stale task, TTL of completed task. |
 |staleThreshold.unit | String | HOURS | Defines time unit used to resolve `staleThreshold.value`. May have value of `SECONDS`, `MINUTES`, `HOURS`, `DAYS`|
 
