@@ -48,4 +48,5 @@ org:
 
 ## Meta
 
-repository : [ametiste-routine-mod-shredder](https://github.com/ametiste-oss/ametiste-routine-framework/tree/master/ametiste-routine-mod-shredder)
+* repository : [ametiste-routine-mod-shredder](https://github.com/ametiste-oss/ametiste-routine-framework/tree/master/ametiste-routine-mod-shredder)
+* related issues: [#11](https://github.com/ametiste-oss/ametiste-routine-framework/issues/11)
