@@ -31,7 +31,7 @@ Note, all properties must be start with `org.ametiste.routine.mod.shredder` pref
 
 ### Configuration Example
 
-Example of `application.yml` that enables shredding for every 10 seconds to remove stale tasks, completed 10 and more seconds ago.
+Example of `application.yml` that enables shredding for every 10 seconds to remove stale DONE and TERMINATED tasks, completed 10 and more seconds ago.
 
 ```
 org:
@@ -41,6 +41,7 @@ org:
         shredder:
           enabled: true
           shreddingRate: 10000
+          staleStates: DONE,TERMINATED
           staleThreshold:
             value: 10
             unit: SECONDS
