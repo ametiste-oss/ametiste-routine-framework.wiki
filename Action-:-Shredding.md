@@ -1,0 +1,51 @@
+## Overview
+
+This action allow to remove completed tasks automatically to save database performance and disk space.
+
+## Mod Installation
+
+###### As Internal Framework Dependency
+
+`compile project(":ametiste-routine-mod-shredder")`
+
+###### As Application Dependency
+
+`compile "org.ametiste.routine:ametiste-routine-mod-shredder:${routineVersion}"`
+
+###### As Runner Mod
+
+`./mod-install -m ametiste-routine-mod-shredder -v _VERSION_ -b /opt/routine-runner/bundles`
+
+## Mod Configuration
+
+Next table describes allowed configuration properties and applied effects. 
+
+Note, all properties must be start with `org.ametiste.routine.mod.shredder` prefix.
+
+| Name   | Type | Default Value | Description |
+|------------|-------|---------------|-------------|
+|enabled | Boolean | false | Enables shredding action. |
+|shreddingRate | Long | 60000 | Defines fixed rate of shredding task launches in milliseconds. |
+|staleThreshold.value | Integer | 12 | Defines threshold time value to stale task, TTL of completed task. |
+|staleThreshold.unit | String | HOURS | Defines time unit used to resolve `staleThreshold.value`. May have value of `SECONDS`, `MINUTES`, `HOURS`, `DAYS`|
+
+### Configuration Example
+
+Example of `application.yml` that enables shredding for every 10 seconds to remove stale tasks, completed 10 and more seconds ago.
+
+```
+org:
+  ametiste:
+    routine:
+      mod:
+        shredder:
+          enabled: true
+          shreddingRate: 10000
+          staleThreshold:
+            value: 10
+            unit: SECONDS
+```
+
+## Meta
+
+repository : [ametiste-routine-mod-shredder](https://github.com/ametiste-oss/ametiste-routine-framework/tree/master/ametiste-routine-mod-shredder)
