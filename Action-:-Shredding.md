@@ -48,6 +48,24 @@ org:
             unit: SECONDS
 ```
 
+## Mod Components
+
+### Actions
+
+* mod-shredder-shredding-action - _action that schedules stale shredding tasks, executing periodically by fixed rate._
+
+### Task Schemas
+
+* mod-shredder-scheme-shredding-stale-tasks - _scheme to create task that removes another stale tasks. Note, only mod-shredder is allowed to issue tasks of the scheme._
+
+### Tasks Operations
+
+* mod-shredder-op-shredding-stale - _operation to remove stale tasks._
+
+### Reports
+
+* SHREDDING_STALE_REPORT - _simple mod report that contains information about shredding operation execution._     
+
 ## Meta
 
 * repository : [ametiste-routine-mod-shredder](https://github.com/ametiste-oss/ametiste-routine-framework/tree/master/ametiste-routine-mod-shredder)
