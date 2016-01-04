@@ -99,6 +99,7 @@ Default repository in script is `http://dl.bintray.com/ametiste-oss/maven`. So i
 ##### Restrictions
 
 Script install mod without transitive dependencies. So if module depends on other you need install it separately.
+
 For example if you need install `backlog` you need install `mod-tasklog` and `mod-backlog`:
 ```bash
 ./mod-install -g org.ametiste.routine -m ametiste-routine-mod-tasklog -v 0.2.0 -b /opt/routine-runner/bundles
